@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f3f4f6;
+
+
+}
+
+.app {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap:20px;
+
+}
+
+.widget {
+  background: white;
+  border-radius: 14px;
+  padding: 20px 24px;
+  width: 180px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+}
+
+.widget:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+.widget h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+}
+
+.temp {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 6px 0;
+}
+
+.meta {
+  color: #6b7280;
+  font-size: 14px;
+}
