@@ -28,6 +28,9 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
 }
 
 h1 {
