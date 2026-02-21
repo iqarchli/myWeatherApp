@@ -17,10 +17,10 @@ function WeatherWidget({ city, lat, lon, onRemove}) {
 
   return (
     <div className="widget">
-      <button className="close" onClick={onRemove}>×</button>
       <h3>{city}</h3>
       <p>{weather.temperature}°C</p>
       <p>Wind: {weather.windspeed} km/h</p>
+       <button className="close" onClick={onRemove}>×</button>
     </div>
   );
 }

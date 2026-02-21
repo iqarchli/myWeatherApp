@@ -95,8 +95,12 @@ function App() {
           onChange={(e) => handleSearch(e.target.value)}
           placeholder="Search city..."
         />
+        <button className="closeSearch">×</button>
+       
        {suggestions.length > 0 && (
+          
     <div className="suggestions">
+      
       {suggestions.map((s, i) => (
         <div
           key={i}
